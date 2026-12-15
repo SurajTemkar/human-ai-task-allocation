@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite it as below."
+title: "Code for: case-level task allocation between human reviewers and AI"
+authors:
+  - family-names: "Temkar"
+    given-names: "Suraj"
+    # add affiliation and ORCID if you have them
+version: "1.0.0"
+date-released: "2026-12-00"   # replace with the release date
+license: MIT
+repository-code: "https://github.com/SurajTemkar/human-ai-task-allocation"

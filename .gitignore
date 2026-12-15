@@ -1,0 +1,12 @@
+# Never commit raw data (FiFAR is large; ImageNet-16H must not be redistributed)
+data/*
+!data/.gitkeep
+!data/README.md
+*.parquet
+*.csv.gz
+*.zip
+*.pkl
+.ipynb_checkpoints/
+__pycache__/
+.DS_Store
+.env
